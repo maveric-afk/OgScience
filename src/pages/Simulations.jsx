@@ -18,7 +18,8 @@ const SIMULATIONS = [
     { title: "YDSE Interference", image: "/VBT_COVER.jpg", src: "/sims/physics/ydse.html", category: "Physics" },
     { title: "Electromagnetism (Lenz's Law)", image: "/VBT_COVER.jpg", src: "/sims/physics/electromagnetism.html", category: "Physics" },
     { title: "Ideal Gas Lab", image: "/VBT_COVER.jpg", src: "/sims/chemistry/ideal-gas-lab.html", category: "Chemistry" },
-    { title: "Projectile Motion", image: "/VBT_COVER.jpg", src: "/sims/physics/projectile-arena.html", category: "Physics" }
+    { title: "Projectile Motion", image: "/VBT_COVER.jpg", src: "/sims/physics/projectile-arena.html", category: "Physics" },
+    { title: "Acid Base Titration", image: "/VBT_COVER.jpg", src: "/sims/chemistry/Acid-Base Titration Classroom Simulation.html", category: "Chemistry" }
 ];
 
 /* ─── PAGE-SPECIFIC STYLES ─── */

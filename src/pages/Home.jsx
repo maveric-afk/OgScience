@@ -502,7 +502,7 @@ function Hero() {
                         <a className="btn-ghost" href="#HowItWorks">How It Works</a>
                     </div>
                     <div style={{ display: "flex", gap: "clamp(24px,4vw,48px)", marginTop: 72, paddingTop: 40, borderTop: "1px solid rgba(255,255,255,0.07)", flexWrap: "wrap", animation: "fadeUp .9s 400ms both" }}>
-                        {[["50+", "Simulations"], ["6", "Science Subjects"], ["100K+", "Learners Reached"]].map(([n, l]) => (
+                        {[["10+", "Simulations"], ["3", "Science Subjects"], ["1K+", "Learners Reached"]].map(([n, l]) => (
                             <div key={l}>
                                 <div className="syne" style={{ fontSize: "clamp(22px,3vw,28px)", fontWeight: 800, color: "#fff", lineHeight: 1 }}>{n}</div>
                                 <div style={{ fontSize: 11, color: "rgba(255,255,255,0.35)", marginTop: 4, letterSpacing: "0.06em", textTransform: "uppercase" }}>{l}</div>
